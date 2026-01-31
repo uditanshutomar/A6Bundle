@@ -1,0 +1,23 @@
+{
+  "receipt_type": "DecisionReceipt",
+  "version": "1.2",
+  "receipt_id": "cdr-deb37144d2a57cab",
+  "issued_at": "2026-01-29T18:13:43.962Z",
+  "gate_receipt_id": "cgr-gen-bc8858f8",
+  "verdict": "ADMIT",
+  "binding_proof": {
+    "aud": "demo-aud",
+    "tenant_id": "demo-tenant",
+    "subject": {
+      "action_id": "commit-001",
+      "action_digest": "sha256:0687ca68bbdcfbb4c87a3907fe394d59a72ef8238a479c4286ae0100a99d312e"
+    },
+    "policy": {
+      "policy_digest": "sha256:88239506115fcabe6760091d9f3f4d8d1df5349b4530e4bd009b20ea61108fc6",
+      "epoch": 1,
+      "version": "1.0.0"
+    }
+  },
+  "signature": "V5VviyFe0N_-onu7DtZZBh13X_J9C7khWh34mXf6LElFAsntncRLmE03PccU95byHNImkyAaP4AS74OVOJQ4Cg",
+  "signer_pubkey": "-dDoWvoZMdzn3jFpeQowrBnuH20U3S-2k_PUERs4PgI"
+}

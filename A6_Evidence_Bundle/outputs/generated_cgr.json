@@ -1,0 +1,20 @@
+{
+  "receipt_id": "cgr-gen-bc8858f8",
+  "receipt_type": "GateReceipt",
+  "version": "1.2",
+  "issued_at": "2026-01-29T18:13:43.858Z",
+  "expires_at": "2026-01-29T19:13:43.858Z",
+  "aud": "demo-aud",
+  "tenant_id": "demo-tenant",
+  "subject": {
+    "action_id": "commit-001",
+    "action_digest": "sha256:0687ca68bbdcfbb4c87a3907fe394d59a72ef8238a479c4286ae0100a99d312e"
+  },
+  "policy": {
+    "policy_digest": "sha256:88239506115fcabe6760091d9f3f4d8d1df5349b4530e4bd009b20ea61108fc6",
+    "epoch": 1,
+    "version": "1.0.0"
+  },
+  "signature": "NOeRueqCf1Vwg0TVwNGEC9R-XDbQGHPf5szCVX_lgx1FFsvxhdArT4hzcAANHJoM3EgtietQtFGABYDwLwEQDg",
+  "signer_pubkey": "9IfF9VdBX8u8MdMoFIGp56FNDSFab0IQDzBxQNOVyqQ"
+}

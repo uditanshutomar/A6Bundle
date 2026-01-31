@@ -1,0 +1,27 @@
+{
+  "version": "cgr-1.2",
+  "gate_receipt_id": "cgr-test-001",
+  "verdict": "ADMIT",
+  "aud": "service-a",
+  "tenant_id": "tenant-1",
+  "subject": {
+    "action_id": "act-123",
+    "action_digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "policy": {
+    "policy_id": "pol-1",
+    "policy_digest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "decider": {
+    "identity": "opa-engine",
+    "version": "1.0.0",
+    "nonce": "Q0hFQ0stTk9OQ0UtMjJjaA"
+  },
+  "issued_at": "2026-01-21T10:00:00Z",
+  "expires_at": "2026-01-25T10:00:00Z",
+  "signature": {
+    "alg": "rs256",
+    "kid": "test-key-01",
+    "sig": "2A1-tu9ihwHVucl5OjAz7lQTtKtT6ipNQfxEADP4uivdboFFkIhAsPe565InqdHnAyxeZ68MJy2jMaGzCQVNBA"
+  }
+}
